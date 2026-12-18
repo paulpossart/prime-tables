@@ -1,0 +1,25 @@
+{
+  "name": "prime-tables",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "prime": "node index.js",
+    "test": "vitest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/paulpossart/prime-tables.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/paulpossart/prime-tables/issues"
+  },
+  "homepage": "https://github.com/paulpossart/prime-tables#readme",
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}
