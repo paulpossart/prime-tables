@@ -1,4 +1,4 @@
-function generatePrimes(num) {
+export function generatePrimes(num) {
     const primesArray = [];
     let primeCandidate = 2;
 
@@ -20,7 +20,7 @@ function generatePrimes(num) {
     return primesArray;
 };
 
-function generateTable(num) {
+export function generateTable(num) {
     const firstRow = generatePrimes(num);
     const primeTable = [firstRow];
 
@@ -54,5 +54,5 @@ export function renderTable(num) {
 
         if (rowCount < num + 1) output += '\n|';
     }
-    return output;
+    return output.toString();
 }

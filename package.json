@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "prime": "node index.js",
-    "test": "vitest"
+    "test": "vitest",
+    "coverage": "vitest run --coverage"
   },
   "repository": {
     "type": "git",
@@ -20,6 +21,7 @@
   },
   "homepage": "https://github.com/paulpossart/prime-tables#readme",
   "devDependencies": {
+    "@vitest/coverage-v8": "^5.1.2",
     "vitest": "^5.1.2"
   }
 }
