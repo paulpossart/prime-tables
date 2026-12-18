@@ -20,4 +20,20 @@ function generatePrimes(num) {
     return primesArray;
 };
 
-console.log(generatePrimes(10));
+function generateTable(num) {
+    const firstRow = generatePrimes(num);
+    const primeTable = [firstRow];
+
+    for (let n of firstRow) {
+        const row = [n];
+
+        for (let idx = 0; idx < num; idx++) {
+            let x = n * firstRow[idx];
+            row.push(x);
+        }
+        primeTable.push(row);
+    }
+    return primeTable;
+};
+
+console.log(generateTable(4));
