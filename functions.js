@@ -1,8 +1,9 @@
 export function generatePrimes(num) {
     const primesArray = [];
     let primeCandidate = 2;
+    let arrayLength = 0;
 
-    for (let i = 0; primesArray.length < num; i++) {
+    while (arrayLength < num) {
         let divisor = 2;
 
         while (primeCandidate !== divisor) {
@@ -13,7 +14,8 @@ export function generatePrimes(num) {
         }
 
         if (primeCandidate === divisor) {
-            primesArray.push(primeCandidate);
+            primesArray[arrayLength] = primeCandidate;
+            arrayLength++;
         }
         primeCandidate++;
     }
@@ -23,15 +25,19 @@ export function generatePrimes(num) {
 export function generateTable(num) {
     const firstRow = generatePrimes(num);
     const primeTable = [firstRow];
+    let tableLength = 1;
 
     for (let n of firstRow) {
         const row = [n];
+        let rowLength = 1;
 
         for (let idx = 0; idx < num; idx++) {
             let x = n * firstRow[idx];
-            row.push(x);
+            row[rowLength] = x;
+            rowLength++;
         }
-        primeTable.push(row);
+        primeTable[tableLength] = row;
+        tableLength++;
     }
     return primeTable;
 };
