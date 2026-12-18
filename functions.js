@@ -5,15 +5,18 @@ export function generatePrimes(num) {
 
     while (arrayLength < num) {
         let divisor = 2;
+        let isPrime = true;
+        let primeCandSqrRt = primeCandidate ** 0.5;
 
-        while (primeCandidate !== divisor) {
+        while (divisor <= primeCandSqrRt) {
             if (primeCandidate % divisor === 0) {
+                isPrime = false;
                 break;
             }
             divisor++;
         }
 
-        if (primeCandidate === divisor) {
+        if (isPrime) {
             primesArray[arrayLength] = primeCandidate;
             arrayLength++;
         }
