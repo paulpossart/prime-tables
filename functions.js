@@ -22,8 +22,11 @@ export function generatePrimes(num) {
     return primesArray;
 };
 
-export function generateTable(num) {
-    const firstRow = generatePrimes(num);
+export function generateTable(
+    num,
+    primeGenerator = generatePrimes
+) {
+    const firstRow = primeGenerator(num);
     const primeTable = [firstRow];
     let tableLength = 1;
 
@@ -42,8 +45,12 @@ export function generateTable(num) {
     return primeTable;
 };
 
-export function renderTable(num) {
-    const table = generateTable(num);
+export function renderTable(
+    num,
+    tableGenerator = generateTable,
+    primeGenerator = generatePrimes
+) {
+    const table = tableGenerator(num, primeGenerator);
     let output = '|     |';
     let rowCount = 0;
 
