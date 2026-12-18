@@ -17,6 +17,6 @@ npm run coverage
 - I like my output, it looks tidy and remains consistent for primes up to five digits. On my fullscreen console it's good for an input of up to 30 primes.
 
 ## Improvements
-- My output function could be made more universal by checking the number of digits in the last prime, and then using .padStart() to dynamically format the columns for an even output, regardless of how many primes were generated. However, I felt I'd used enough time for the exercise to try and implement this.
+- My output function could be made more universal by checking the number of digits in the last prime, and then using .padStart() to dynamically format the columns for an even output, regardless of how many primes were generated. However, I felt I'd used enough time on the challenge to try and implement this.
 
 - The prime generation algorithm could be improved further by only using the array of previously discovered primes as divisors against which to check potential primes. I have some notes on the Sieve of Eratosthenes, and would like to try a solution based on that, but given the time constraint I felt that my original solution would be quicker to implement.
