@@ -21,6 +21,14 @@ describe('generatePrimes', () => {
         expect(primes).toHaveLength(1000);
         expect(primes[999]).toBe(7919);
     });
+
+    it('logs how long to generate 10000 primes', () => {
+        const start = performance.now();
+        const primes = generatePrimes(10000);
+        const duration = performance.now() - start;
+
+        console.log(`Generated ${primes.length} primes in: ${duration.toFixed(2)}ms`);
+    });
 });
 
 describe('generateTable', () => {
