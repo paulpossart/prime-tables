@@ -1,7 +1,7 @@
 export function generatePrimes(num) {
-    const primesArray = [];
-    let primeCandidate = 2;
-    let arrayLength = 0;
+    const primesArray = [2];
+    let primeCandidate = 3;
+    let arrayLength = 1;
 
     while (arrayLength < num) {
         let divisor = 2;
@@ -17,7 +17,7 @@ export function generatePrimes(num) {
             primesArray[arrayLength] = primeCandidate;
             arrayLength++;
         }
-        primeCandidate++;
+        primeCandidate += 2;
     }
     return primesArray;
 };
